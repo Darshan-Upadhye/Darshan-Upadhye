@@ -1,119 +1,115 @@
 <div align="center">
 
-<!-- ================= HERO BANNER — dark terminal palette ================= -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f0a,50:0f1a0f,100:0a0f0a&height=200&section=header&text=Darshan%20Upadhye&fontSize=46&fontColor=A3E635&fontAlignY=42&desc=Full%20Stack%20Developer&descAlignY=62&descAlign=50&descColor=ffffff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Darshan%20Upadhye&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Web%20Developer%20%7C%20MERN%20%2B%20Next.js&descAlignY=55&descSize=18" width="100%"/>
 
-<!-- ================= TYPING BANNER ================= -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=900&color=A3E635&background=0A0F0A00&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=90&lines=const+developer+%3D+%7B+role%3A+%22Full+Stack+Developer%22+%7D;stack%3A+%5B%22Next.js%22%2C+%22Node.js%22%2C+%22TypeScript%22%2C+%22MongoDB%22%5D;passion%3A+%5B%22Clean+Code%22%2C+%22System+Design%22%5D" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full+Stack+Web+Developer+(MERN+%2B+Next.js);Building+Scalable%2C+Data-Driven+Web+Applications;RESTful+APIs+%7C+Clean+Code+%7C+Agile+Delivery;Final-Year+B.Tech+%40+ECE+%7C+Class+of+2026;Open+to+Full-Time+Full+Stack+Roles" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/●_Available_for_opportunities-0A0F0A?style=flat-square&color=0A0F0A&labelColor=0A0F0A&logoColor=A3E635" height="0"/>
-
-**🟢 Available for opportunities**
-
-<br/>
-
-<!-- Nav bar, mirroring the portfolio's Home / About / Projects / Skills / Contact -->
-<a href="#-about-me"><img src="https://img.shields.io/badge/🏠_Home-0A0F0A?style=for-the-badge&color=0A0F0A&labelColor=0A0F0A" /></a>
-<a href="#-about-me"><img src="https://img.shields.io/badge/👤_About-0A0F0A?style=for-the-badge&color=0A0F0A&labelColor=0A0F0A" /></a>
-<a href="#-featured-projects"><img src="https://img.shields.io/badge/▦_Projects-0A0F0A?style=for-the-badge&color=0A0F0A&labelColor=0A0F0A" /></a>
-<a href="#-engineering-stack"><img src="https://img.shields.io/badge/⟨/⟩_Skills-0A0F0A?style=for-the-badge&color=0A0F0A&labelColor=0A0F0A" /></a>
-<a href="#-lets-connect"><img src="https://img.shields.io/badge/✉_Contact-0A0F0A?style=for-the-badge&color=0A0F0A&labelColor=0A0F0A" /></a>
+<img src="https://img.shields.io/badge/STATUS-Open%20to%20Work-38BDF8?style=for-the-badge&labelColor=0f2027"/>
+<img src="https://img.shields.io/badge/EDUCATION-B.Tech%20ECE%20%E2%80%9926-2c5364?style=for-the-badge&labelColor=0f2027"/>
+<img src="https://img.shields.io/badge/LOCATION-Sangli%2C%20Maharashtra-203a43?style=for-the-badge&labelColor=0f2027"/>
+<img src="https://komarev.com/ghpvc/?username=Darshan-Upadhye&label=Profile%20Views&color=38BDF8&style=for-the-badge"/>
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-A3E635?style=for-the-badge&logoColor=0A0F0A&color=A3E635)](https://darshan-upadhye-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0F0A?style=for-the-badge&logo=linkedin&logoColor=A3E635)](https://www.linkedin.com/in/darshan-upadhye-02a9a5287/)
-[![GitHub](https://img.shields.io/badge/GitHub-0A0F0A?style=for-the-badge&logo=github&logoColor=A3E635)](https://github.com/Darshan-Upadhye)
-[![Gmail](https://img.shields.io/badge/Email-0A0F0A?style=for-the-badge&logo=gmail&logoColor=A3E635)](mailto:darshanupadhye272@gmail.com)
-
-<img src="https://komarev.com/ghpvc/?username=Darshan-Upadhye&label=Profile%20Views&color=A3E635&style=for-the-badge&labelColor=0A0F0A" alt="profile views"/>
-<img src="https://img.shields.io/github/followers/Darshan-Upadhye?label=Followers&style=for-the-badge&color=A3E635&labelColor=0A0F0A" alt="followers"/>
+<a href="mailto:darshanupadhye272@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/darshan-upadhye-02a9a5287/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://darshan-upadhye-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/Darshan-Upadhye"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </div>
 
----
+<br/>
 
-## 👤 About Me
+## 📑 Table of Contents
+<samp>
 
-```js
-const developer = {
-  name: "Darshan Akshay Upadhye",
-  role: "Full Stack Developer",
-  passion: ["Problem Solving", "Clean Code", "System Design"],
-  stack: ["Next.js", "Node.js", "TypeScript", "MongoDB"],
-  education: "B.Tech — Electronics & Computer Engineering, 2022–2026",
+[About Me](#about-me) · [Engineering Stack](#engineering-stack) · [Featured Projects](#featured-projects) · [Certifications & Training](#certifications--training) · [Achievements & Leadership](#achievements--leadership) · [GitHub Analytics](#github-analytics) · [Currently Exploring](#currently-exploring) · [Let's Connect](#lets-connect)
+
+</samp>
+
+<br/>
+
+## About Me
+
+```javascript
+const darshanUpadhye = {
+  role: "Full Stack Web Developer (Fresher)",
   location: "Sangli, Maharashtra, India",
-};
-
-const build = (idea) => {
-  return impact;
+  education: "B.Tech, Electronics & Computer Engineering — 2022 – 2026",
+  institution: "Sharad Institute of Technology, College of Engineering, Yadrav",
+  stack: ["MongoDB", "Express.js", "React.js", "Node.js", "Next.js"],
+  strengths: ["RESTful API design", "Data Structures & Algorithms", "OOP", "Debugging"],
+  philosophy: "Ship clean, maintainable code — then make it scale.",
+  currentlyLearning: ["System Design", "Cloud Infrastructure", "Advanced DSA"],
+  lookingFor: "Full Stack Developer roles in fast-paced product teams",
 };
 ```
 
-> I build scalable, accessible, and efficient web applications that solve real-world problems. Passionate about clean code and system design.
+- 🎓 Final-year **B.Tech in Electronics & Computer Engineering (ECE)**, graduating 2026
+- 💻 Hands-on builder of full-stack, database-driven web applications using the **MERN stack** and **Next.js**
+- 🧠 Strong foundation in **Data Structures & Algorithms**, Object-Oriented Programming, and problem solving
+- 🎯 Career goal: grow into a production-grade Full Stack Developer, contributing to real-world, high-impact systems
+- 🤝 Comfortable in **Agile/Scrum** environments — quick learner, detail-oriented debugger, clear communicator
+- 🌱 Actively expanding into cloud computing and system design fundamentals
+- 🌐 Languages: English & Hindi (fluent) · Marathi (native) · Kannada (intermediate)
 
-- 🎓 Pursuing **B.Tech in Electronics and Computer Engineering** at Sharad Institute of Technology College of Engineering — graduating **2026**
-- 🧱 End-to-end MERN + Next.js developer — from UI to REST APIs to database schema design
-- 🐛 Strong debugging, troubleshooting, and Agile/Scrum collaboration habits
-- 🚀 Currently seeking a **Full Stack Developer** role to grow inside a fast-paced engineering team
+<br/>
+
+## Engineering Stack
 
 <div align="center">
 
-[![View My Work](https://img.shields.io/badge/▸_View_My_Work-A3E635?style=for-the-badge&logoColor=0A0F0A&color=A3E635)](#-featured-projects)
-[![Resume](https://img.shields.io/badge/Resume_⇩-0A0F0A?style=for-the-badge&color=0A0F0A&logoColor=A3E635)](https://darshan-upadhye-portfolio.vercel.app/)
+**Frontend Development**
+<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs" />
+
+**Backend Engineering**
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+
+**Database Management**
+<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+
+**Tools & Version Control**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
 
 </div>
 
----
-
-## 🏆 Achievements & Leadership
-
-| 🏅 Category | 📌 Highlight |
+| Category | Technologies |
 |---|---|
-| **Hackathons** | AWS FinArva 2025 · Tata Technologies InnoVent 2025–2026 |
-| **Leadership** | Indigo Squad Member — Mood Indigo, IIT Bombay (6 months, event ops & logistics) |
-| **Cloud** | Google Cloud Arcade Facilitator Program (2025) |
-| **Fellowship** | Bharat Fellowship 2026 Cohort — built NREGA Mitra for open-data transparency |
+| 🎨 **Frontend** | HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, Responsive Web Design |
+| ⚙️ **Backend** | Node.js, Express.js, RESTful API Development, Server-Side Logic |
+| 🗄️ **Databases** | MongoDB, MySQL, SQL, Data Modeling |
+| 🛠️ **Tools & DevOps** | Git, GitHub, VS Code, Postman, Vercel Deployment |
+| 🧩 **CS Fundamentals** | Data Structures & Algorithms, OOP, Problem Solving |
+| 🤝 **Collaboration** | Agile/Scrum, Debugging & Troubleshooting, Cross-Functional Communication |
 
-<div align="center">
+<br/>
 
-![Forage](https://img.shields.io/badge/Forage-0A0F0A?style=flat-square&color=0A0F0A&logoColor=A3E635)
-![NSDC](https://img.shields.io/badge/NSDC_%2F_Skill_India-0A0F0A?style=flat-square&color=0A0F0A&logoColor=A3E635)
-![EduSkills](https://img.shields.io/badge/EduSkills_Foundation-0A0F0A?style=flat-square&color=0A0F0A&logoColor=A3E635)
-![TCS iON](https://img.shields.io/badge/TCS_iON_Career_Edge-0A0F0A?style=flat-square&color=0A0F0A&logoColor=A3E635)
-
-*Data Visualization & BI (Forage) · Web Design & Development (NSDC) · Full Stack Virtual Internship (EduSkills) · Career Edge: Young Professional (TCS)*
-
-</div>
-
----
-
-## ▦ Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌾 NREGA Mitra
+### 🏛️ NREGA Mitra
 **Citizen-Centric MGNREGA Data Visualization Platform**
 
-Built for the **Bharat Fellowship 2026 Cohort** to promote open-data transparency around MGNREGA employment data.
+Built for the **Bharat Fellowship 2026 Cohort** to make India's MGNREGA rural-employment data transparent and accessible to citizens.
 
-**Problem Solved** — Rural transparency data on MGNREGA is fragmented; NREGA Mitra turns raw government datasets into clear, navigable insights.
+**The problem:** MGNREGA program data is large, scattered, and hard for citizens and local officials to interpret in raw form.
 
-**Architecture** — Next.js frontend · Express.js REST API layer · MongoDB storage for large-scale datasets
-
-**Highlights**
-- Optimized large-scale dataset tracking for regional resource visibility
-- Improved performance-reporting metrics rendering at scale
+**What it does:** Visualizes large-scale MGNREGA datasets through an interactive dashboard, improving regional resource visibility and performance-reporting metrics.
 
 `Next.js` `Express.js` `MongoDB` `REST API`
 
-🔗 [Live Demo](https://darshan-upadhye-portfolio.vercel.app/)
+[🔗 View Project](https://darshan-upadhye-portfolio.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
@@ -121,156 +117,173 @@ Built for the **Bharat Fellowship 2026 Cohort** to promote open-data transparenc
 ### 🍽️ DineEase
 **Smart Management System for Restaurants & Hotels**
 
-Full-stack platform to manage orders, reservations, and customer data for hospitality businesses.
+A full-stack operations tool for managing restaurant/hotel orders, reservations, and customer data.
 
-**Problem Solved** — Manual order/reservation tracking slows restaurant operations; DineEase centralizes it into one system.
+**The problem:** Manual order and reservation tracking slows down service and creates data silos for hospitality staff.
 
-**Architecture** — Next.js full-stack app (frontend + API routes) · MongoDB for order/reservation/customer data modeling
+**What it does:** Streamlines end-to-end order fulfillment, applying core inventory-management and SLA-adherence principles to a real operational workflow.
 
-**Highlights**
-- Streamlined end-to-end order fulfillment workflows
-- Applied inventory-management and SLA-adherence principles
+`Next.js` `MongoDB` `Full-Stack`
 
-`Next.js` `MongoDB` `REST API`
-
-🔗 [Live Demo](https://darshan-upadhye-portfolio.vercel.app/)
+[🔗 View Project](https://darshan-upadhye-portfolio.vercel.app/)
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### 🎙️ RakshaSootra — *The Sootra of Peaceful Driving*
+### 🎙️ RakshaSootra — The Sootra of Peaceful Driving
 **AI & Voice-Powered Driving Companion**
 
-An emotion-aware AI voice assistant built to make driving calmer and hands-free.
+An emotion-aware AI voice assistant built to make driving calmer and safer through speech recognition and synthesis.
 
-**Problem Solved** — Driver stress and distraction from manual phone interaction are safety risks; RakshaSootra offers calming, voice-first assistance instead.
+**The problem:** Driver stress and distraction from manual phone interaction are safety risks on the road.
 
-**Architecture** — Speech recognition for hands-free input · Speech synthesis for real-time voice guidance · Real-time navigation & service-booking integration (food ordering, parking)
+**What it does:** Delivers calming, hands-free voice guidance and enables hands-free services like food ordering and parking booking, with real-time navigation assistance — demonstrating proactive exception handling and rapid response design.
 
-**Highlights**
-- Emotion-aware guidance to reduce driver stress
-- Hands-free voice-based food ordering & parking booking
+`Speech Recognition` `Speech Synthesis` `AI Voice Assistant` `Real-Time Navigation`
 
-`Speech Recognition` `Speech Synthesis` `JavaScript` `AI Voice Interaction`
-
-🔗 [Live Demo](https://darshan-upadhye-portfolio.vercel.app/)
+[🔗 View Project](https://darshan-upadhye-portfolio.vercel.app/)
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## ⟨/⟩ Engineering Stack
+## Certifications & Training
+
+| Certification | Issuer | Date |
+|---|---|---|
+| 🏅 Data Visualization & Business Intelligence Job Simulation | Forage | Jun 2025 |
+| 🏅 Web Design and Development | NSDC & Skill India Digital Hub | Sep 2025 |
+| 🏅 Full Stack Web Development Virtual Internship | EduSkills Foundation | Jun 2025 |
+| 🏅 TCS iON Career Edge: Young Professional | Tata Consultancy Services | Jul 2023 |
+
+<sub>TCS iON Career Edge covered business communication, professional reporting fundamentals, and workplace etiquette.</sub>
+
+<br/>
+
+## Achievements & Leadership
+
+- 🎪 **Volunteer Leadership** — Indigo Squad Member (6 months) at **Mood Indigo, IIT Bombay**, managing event operations, real-time logistics, vendor coordination, and cross-functional team communication
+- 🚀 **Hackathon Participation** — Competed in **AWS FinArva 2025** and **Tata Technologies InnoVent 2025–26**, collaborating to pitch data-driven solutions
+- ☁️ **Cloud Computing** — Completed the **Google Cloud Arcade Facilitator Program (2025)**, building foundational skills in cloud data infrastructure
 
 <div align="center">
 
-**Languages**
-<br/>
-![JavaScript](https://img.shields.io/badge/JavaScript-0A0F0A?style=for-the-badge&logo=javascript&logoColor=A3E635)
-![HTML5](https://img.shields.io/badge/HTML5-0A0F0A?style=for-the-badge&logo=html5&logoColor=A3E635)
-![CSS3](https://img.shields.io/badge/CSS3-0A0F0A?style=for-the-badge&logo=css3&logoColor=A3E635)
-![SQL](https://img.shields.io/badge/SQL-0A0F0A?style=for-the-badge&logo=mysql&logoColor=A3E635)
-
-**Frontend**
-<br/>
-![React](https://img.shields.io/badge/React-0A0F0A?style=for-the-badge&logo=react&logoColor=A3E635)
-![Next.js](https://img.shields.io/badge/Next.js-0A0F0A?style=for-the-badge&logo=next.js&logoColor=A3E635)
-
-**Backend**
-<br/>
-![Node.js](https://img.shields.io/badge/Node.js-0A0F0A?style=for-the-badge&logo=node.js&logoColor=A3E635)
-![Express.js](https://img.shields.io/badge/Express.js-0A0F0A?style=for-the-badge&logo=express&logoColor=A3E635)
-
-**Databases**
-<br/>
-![MongoDB](https://img.shields.io/badge/MongoDB-0A0F0A?style=for-the-badge&logo=mongodb&logoColor=A3E635)
-![MySQL](https://img.shields.io/badge/MySQL-0A0F0A?style=for-the-badge&logo=mysql&logoColor=A3E635)
-
-**Cloud & Tools**
-<br/>
-![Vercel](https://img.shields.io/badge/Vercel-0A0F0A?style=for-the-badge&logo=vercel&logoColor=A3E635)
-![Git](https://img.shields.io/badge/Git-0A0F0A?style=for-the-badge&logo=git&logoColor=A3E635)
-![GitHub](https://img.shields.io/badge/GitHub-0A0F0A?style=for-the-badge&logo=github&logoColor=A3E635)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-0A0F0A?style=for-the-badge&logo=googlecloud&logoColor=A3E635)
-![VS Code](https://img.shields.io/badge/VS_Code-0A0F0A?style=for-the-badge&logo=visualstudiocode&logoColor=A3E635)
-![Postman](https://img.shields.io/badge/Postman-0A0F0A?style=for-the-badge&logo=postman&logoColor=A3E635)
+<img src="https://img.shields.io/badge/Full--Stack%20Projects-3%2B-38BDF8?style=for-the-badge&labelColor=0f2027"/>
+<img src="https://img.shields.io/badge/Certifications-4-38BDF8?style=for-the-badge&labelColor=0f2027"/>
+<img src="https://img.shields.io/badge/Hackathons-2-38BDF8?style=for-the-badge&labelColor=0f2027"/>
+<img src="https://img.shields.io/badge/Leadership-6%20Months-38BDF8?style=for-the-badge&labelColor=0f2027"/>
 
 </div>
 
----
+<br/>
 
-## 🏗️ Core Engineering Practices
-
-- Full-stack web application development (MERN + Next.js)
-- RESTful API design & server-side logic
-- Database modeling & data-driven application design (MongoDB, MySQL)
-- Data Structures & Algorithms, OOP fundamentals
-- Debugging, troubleshooting & performance-minded development
-- Agile/Scrum collaboration & cross-functional communication
-- Deployment & version control workflows (Git, GitHub, Vercel)
-
----
-
-## 📈 GitHub Metrics
+## GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Darshan-Upadhye&show_icons=true&hide_border=true&bg_color=0A0F0A&title_color=A3E635&icon_color=A3E635&text_color=ffffff&border_color=0A0F0A" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darshan-Upadhye&layout=compact&hide_border=true&bg_color=0A0F0A&title_color=A3E635&text_color=ffffff&border_color=0A0F0A" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Darshan-Upadhye&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darshan-Upadhye&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Darshan-Upadhye&hide_border=true&background=0A0F0A&ring=A3E635&fire=A3E635&currStreakLabel=A3E635&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=0A0F0A" />
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Darshan-Upadhye&bg_color=0A0F0A&color=A3E635&line=A3E635&point=ffffff&hide_border=true" width="95%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Darshan-Upadhye&theme=tokyonight&hide_border=true"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Darshan-Upadhye&theme=matrix&no-frame=true&row=1&column=7" />
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Darshan-Upadhye&theme=tokyo-night&hide_border=true"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Darshan-Upadhye&theme=tokyonight&no-frame=true&row=1&column=7"/>
 
 </div>
 
-<!-- Contribution Snake -->
+### 🐍 Contribution Snake
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Darshan-Upadhye/Darshan-Upadhye/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Darshan-Upadhye/Darshan-Upadhye/output/github-contribution-grid-snake-dark.svg"/>
 </div>
 
-> ⚙️ To activate the snake animation, add the [`platane/snk`](https://github.com/Platane/snk) GitHub Action to a repo named exactly `Darshan-Upadhye` — it auto-generates the SVG above on a schedule.
+<details>
+<summary>⚙️ Enable the snake animation (one-time setup)</summary>
+<br/>
 
----
+Add this workflow file to this repo at `.github/workflows/snake.yml`, then push to `main` — GitHub Actions will generate the animation automatically:
 
-## 🌱 Currently Exploring
+```yaml
+name: Generate Snake
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk@v3
+        id: snake-gif
+        with:
+          github_user_name: Darshan-Upadhye
+          outputs: |
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```
+
+</details>
+
+<br/>
+
+## Currently Exploring
 
 <div align="center">
 
-![AI Agents](https://img.shields.io/badge/AI_Agents-0A0F0A?style=for-the-badge&color=0A0F0A&logoColor=A3E635)
-![LLM Engineering](https://img.shields.io/badge/LLM_Engineering-0A0F0A?style=for-the-badge&color=0A0F0A&logoColor=A3E635)
-![System Design](https://img.shields.io/badge/System_Design-0A0F0A?style=for-the-badge&color=0A0F0A&logoColor=A3E635)
-![Cloud Native](https://img.shields.io/badge/Cloud_Native-0A0F0A?style=for-the-badge&logo=googlecloud&logoColor=A3E635)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0A0F0A?style=for-the-badge&logo=kubernetes&logoColor=A3E635)
-![RAG Systems](https://img.shields.io/badge/RAG_Systems-0A0F0A?style=for-the-badge&color=0A0F0A&logoColor=A3E635)
-![Multi--Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-0A0F0A?style=for-the-badge&color=0A0F0A&logoColor=A3E635)
+<img src="https://img.shields.io/badge/System%20Design-2c5364?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cloud%20Computing-2c5364?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Advanced%20DSA-2c5364?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Next.js%20Internals-2c5364?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Open%20Source-2c5364?style=for-the-badge"/>
 
 </div>
 
----
+- 🧭 **System Design** — learning to reason about scalability, data flow, and architecture trade-offs
+- ☁️ **Cloud Infrastructure** — building on my Google Cloud Arcade foundations
+- 🧮 **Advanced DSA** — sharpening problem-solving depth for technical interviews
+- 🌍 **Open Source** — looking for my first meaningful contributions
 
-## ✉ Let's Connect
+<br/>
+
+## Let's Connect
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-A3E635?style=for-the-badge&logoColor=0A0F0A&color=A3E635)](https://darshan-upadhye-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0F0A?style=for-the-badge&logo=linkedin&logoColor=A3E635)](https://www.linkedin.com/in/darshan-upadhye-02a9a5287/)
-[![GitHub](https://img.shields.io/badge/GitHub-0A0F0A?style=for-the-badge&logo=github&logoColor=A3E635)](https://github.com/Darshan-Upadhye)
-[![Gmail](https://img.shields.io/badge/Email-0A0F0A?style=for-the-badge&logo=gmail&logoColor=A3E635)](mailto:darshanupadhye272@gmail.com)
+<a href="mailto:darshanupadhye272@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/darshan-upadhye-02a9a5287/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/Darshan-Upadhye"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://darshan-upadhye-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
-### `"A good engineer doesn't just make it work — they make it work well, for everyone, at scale."`
+### 💬
+*"Clean code today is scalable architecture tomorrow — build like someone else's product depends on it, because eventually, it will."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f0a,50:0f1a0f,100:0a0f0a&height=100&section=footer" width="100%"/>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" width="100%"/>
 
 </div>
